@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "808351389129",
+    "firebase_url": "https://nearbuddy-7dfd1-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "nearbuddy-7dfd1",
+    "storage_bucket": "nearbuddy-7dfd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808351389129:android:e5d2800e1d3a0887438418",
+        "android_client_info": {
+          "package_name": "com.example.nearbuddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808351389129-nhdnmk9s02dhpavh24m84no7vqf1kf3d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nearbuddy",
+            "certificate_hash": "164cab26749194aad64fe052c3afde5c1652d8d2"
+          }
+        },
+        {
+          "client_id": "808351389129-r9gm0ld7vbqcasrb7j3l78d3sd8cvmsv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4kBW9PBNQ2xdtpOZ_EhU_CeOdjjwrN8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808351389129-r9gm0ld7vbqcasrb7j3l78d3sd8cvmsv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

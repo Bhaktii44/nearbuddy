@@ -1,0 +1,52 @@
+[
+  {
+    "uid": "user_001",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "photoUrl": "https://example.com/photos/alice.jpg",
+    "about": "Loves nature and outdoor adventures.",
+    "gender": "Female",
+    "dob": "1995-04-12",
+    "interests": ["Food", "Movies 🎥", "Swimming"]
+  },
+  {
+    "uid": "user_002",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "photoUrl": "https://example.com/photos/bob.jpg",
+    "about": "Enjoys programming and reading books.",
+    "gender": "Male",
+    "dob": "1992-11-30",
+    "interests": ["Programming 💻", "Reading 📚"]
+  },
+  {
+    "uid": "user_003",
+    "name": "Cathy Wu",
+    "email": "cathy@example.com",
+    "photoUrl": "https://example.com/photos/cathy.jpg",
+    "about": "Passionate about food and culinary travel.",
+    "gender": "Female",
+    "dob": "1998-07-20",
+    "interests": ["Food", "Movies 🎥"]
+  },
+  {
+    "uid": "user_004",
+    "name": "David Lee",
+    "email": "david@example.com",
+    "photoUrl": "https://example.com/photos/david.jpg",
+    "about": "Swimmer and fitness enthusiast.",
+    "gender": "Male",
+    "dob": "1990-01-05",
+    "interests": ["Swimming", "Food"]
+  },
+  {
+    "uid": "user_005",
+    "name": "Eva Thompson",
+    "email": "eva@example.com",
+    "photoUrl": "https://example.com/photos/eva.jpg",
+    "about": "Bookworm who codes for fun.",
+    "gender": "Female",
+    "dob": "1996-09-14",
+    "interests": ["Programming 💻", "Reading 📚", "Movies 🎥"]
+  }
+]
